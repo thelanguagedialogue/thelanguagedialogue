@@ -669,3 +669,38 @@ section[id], [id="message"], [id="book"] { scroll-margin-top: calc(var(--head-h)
 
 /* photos come wrapped in <picture> (components/Img.tsx); the wrapper takes no box of its own */
 picture { display: contents; }
+
+/* /italy-phrases/: free phrase sheet (Instagram "comment ITALIA" reels) */
+.phrases .wrap { padding-block: clamp(3.5rem, 8vw, 7rem); display: grid; gap: clamp(3rem, 6vw, 5rem); }
+.phrases .pz-how { color: var(--muted); max-width: 60ch; }
+.phrases h2 { font-size: clamp(2.25rem, 4vw, 3.5rem); line-height: 1.02; }
+.phrases h2 em { color: var(--olive); }
+.phrases .group { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.5rem clamp(1.5rem, 5vw, 5rem); border-top: 1px solid var(--ink); padding-top: clamp(1.75rem, 3vw, 2.5rem); }
+.phrases .ghead p { color: var(--ink-2); margin-top: .875rem; max-width: 32ch; }
+.phrases .pz-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.phrases .pz-item { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr); gap: 1rem; padding: 1.375rem 0; border-bottom: 1px solid var(--line); }
+.phrases .pz-item:first-child { padding-top: .25rem; }
+.phrases .pz-item .n { font: 400 .8125rem/2.2 var(--type); color: var(--ghost); }
+.phrases .it { font: 400 clamp(1.5rem, 2.2vw, 2rem)/1.15 var(--serif); letter-spacing: -.01em; }
+.phrases .say { color: var(--navy); margin-top: .375rem; }
+.phrases .say .w { white-space: nowrap; }
+.phrases .en { color: var(--ink-2); margin-top: .25rem; }
+.phrases .tip { color: var(--muted); font-size: .9375rem; line-height: 1.55; margin-top: .625rem; padding-left: .875rem; border-left: 2px solid var(--olive-l); max-width: 60ch; }
+.phrases .words { background: var(--night); color: var(--cream); padding: clamp(1.75rem, 4vw, 3.5rem); display: grid; gap: 1.75rem; }
+.phrases .words h2 em { color: var(--olive-l); }
+.phrases .words ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; }
+.phrases .words .say { color: var(--olive-l); }
+.phrases .words .en { color: var(--cream-2); }
+.phrases .get { display: flex; align-items: center; gap: 1rem 1.5rem; flex-wrap: wrap; }
+.phrases .get p { color: var(--muted); }
+.phrases .ps { max-width: 56ch; font: 400 clamp(1.1875rem, 1.6vw, 1.375rem)/1.5 var(--serif); }
+.phrases .ps .caps { color: var(--navy); margin-right: .375rem; }
+.phrases .ps em { color: var(--olive); }
+@media (max-width: 900px) { .phrases .group { grid-template-columns: 1fr; } .phrases .words ul { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .phrases .get .btn { width: 100%; } .phrases .pz-item { grid-template-columns: 2rem minmax(0, 1fr); gap: .75rem; } }
+.phrases .from { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1.5rem; align-items: center; max-width: 46rem; }
+.phrases .from .ph-frame { aspect-ratio: 4 / 5; overflow: hidden; }
+.phrases .from .ph-frame img { width: 100%; height: 100%; object-fit: cover; }
+.phrases .from p { font: 400 clamp(1.1875rem, 1.6vw, 1.375rem)/1.5 var(--serif); }
+.phrases .from em { color: var(--olive); }
+@media (max-width: 600px) { .phrases .from { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem; } }
