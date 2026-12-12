@@ -32,7 +32,11 @@ export const metadata: Metadata = {
   manifest: "/site.webmanifest",
   formatDetection: { telephone: false, email: false, address: false },
   // Google Search Console ownership (URL-prefix property https://thelanguagedialogue.com/). Keep it: removing it unverifies the site.
-  verification: { google: "vVSWwjMtYNepjscKCEqVs-ZtIK9uV7i9OKulH4wjXd0" },
+  // "business-profile-verification" = ChatGPT Business Hub ownership of the site (tag from Valentina, 12.12.2026).
+  verification: {
+    google: "vVSWwjMtYNepjscKCEqVs-ZtIK9uV7i9OKulH4wjXd0",
+    other: { "business-profile-verification": "9Ts45WQGEieRU4C4CwU8fzOer3dlwwW99nliSAJ0KDE" },
+  },
 };
 
 export const viewport: Viewport = {
